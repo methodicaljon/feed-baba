@@ -25,7 +25,7 @@ with others.
 
 The OFL allows the licensed fonts to be used, studied, modified and
 redistributed freely as long as they are not sold by themselves. The
-fonts, including any derivative works, can be bundled, embedded, 
+fonts, including any derivative works, can be bundled, embedded,
 redistributed and/or sold with any software provided that any reserved
 names are not used by derivative works. The fonts and derivatives,
 however, cannot be released under any other type of license. The
@@ -187,9 +187,58 @@ main{padding-top:20px}.grid{grid-template-columns:1fr;gap:16px;margin-top:22px}.
 @media(max-width:370px){.tile span{display:none}.date{max-width:145px}.big{font-size:27px}}
 .hours{display:grid;grid-template-columns:repeat(24,1fr);gap:2px;text-align:center;font-size:12px;color:white;margin:12px 0 4px}
 .hours span{padding:6px 0;border-radius:5px}
+body.starting header,body.starting footer{display:none}
+.starting .hero{min-height:240px}
+.starting .front p{max-width:46%}
+#share{margin-bottom:18px;padding:14px 18px;background:#efebfe}
+#share .row{flex-wrap:wrap;gap:6px}
+#share a{padding:10px;background:white;border-radius:12px}
+#share summary{cursor:pointer;font-weight:800}
+#share p{white-space:pre-line;overflow-wrap:anywhere;color:var(--ink)}
 </style>
+<body class="starting">
 <header><div class="wrap"><button class="brand" data-page="Today" id="logo"></button><nav></nav><button class="circle" data-action="settings" aria-label="Settings" id="gear"></button></div></header>
-<main></main>
+<main>
+<section class="hero">
+<svg class="sky" viewBox="0 0 610 280" aria-hidden="true">
+<defs>
+<linearGradient id="fur" x2=".3" y2="1"><stop stop-color="#ffd29a"/><stop offset="1" stop-color="#df9862"/></linearGradient>
+<linearGradient id="moon" x2=".3" y2="1"><stop stop-color="#fff3b7"/><stop offset="1" stop-color="#ffcb69"/></linearGradient>
+<path id="star" d="M0 -12Q2 -2 10 0Q2 2 0 12Q-2 2 -10 0Q-2 -2 0 -12" fill="#fff"/>
+<path id="puff" d="M0 70C-5 39 20 24 42 31C57 -11 122 -7 132 37Q177 28 185 70" fill="white"/>
+<g id="ear"><circle r="31" fill="url(#fur)"/><circle r="19" fill="#bc7555"/><circle cy="4" r="15" fill="#f6a787"/></g>
+</defs>
+<use href="#puff" transform="translate(92 74) scale(.47)" opacity=".55"/>
+<use href="#puff" transform="translate(490 105) scale(.87)" opacity=".6"/>
+<g fill="white"><circle cx="230" cy="88" r="3"/><circle cx="532" cy="96" r="3"/><circle cx="151" cy="155" r="4"/><circle cx="406" cy="20" r="3"/><circle cx="567" cy="33" r="3"/><circle cx="85" cy="66" r="3"/></g>
+<use href="#star" x="195" y="40"/><use href="#star" x="503" y="43"/><use href="#star" x="103" y="186"/><use href="#star" x="577" y="118"/>
+<path fill="url(#moon)" d="M312 19C208 56 250 230 385 229Q425 230 467 193C447 276 263 304 206 181C168 97 233 14 312 19"/>
+<path fill="#f7b649" d="M467 68q3 -7 7 0l6 12 14 2q8 1 2 7l-10 10 2 14q1 7 -6 4l-12 -7 -13 7q-7 3 -5 -5l2 -13 -10 -10q-6 -6 2 -7l14 -2Z"/>
+<ellipse cx="414" cy="220" rx="90" ry="57" fill="url(#fur)"/>
+<path d="M359 180Q430 124 514 205L540 261H358Z" fill="#9991e1"/>
+<path d="M416 166Q467 186 459 236M454 170Q495 193 495 232" stroke="#b9b3f7" stroke-width="15" fill="none"/>
+<g transform="translate(334 136) rotate(-13)">
+<use href="#ear" x="-65" y="-54"/><use href="#ear" x="65" y="-54"/>
+<path fill="url(#fur)" d="M-89 5C-89 -107 89 -107 89 5C100 96 -100 96 -89 5"/>
+<ellipse cx="-53" cy="23" rx="14" ry="8" fill="#f49378"/><ellipse cx="53" cy="23" rx="14" ry="8" fill="#f49378"/>
+<ellipse cy="26" rx="29" ry="23" fill="#ffe4bf"/>
+<g stroke="#583329" fill="none" stroke-width="4.5" stroke-linecap="round"><path d="M-50 4q9 12 19 0M31 4q9 12 19 0"/><path stroke-width="3" d="M0 20v7q-6 9 -12 2M0 27q6 9 12 2"/></g>
+<path d="M-10 15q0 -7 10 -6t10 6q-10 16 -20 0" fill="#583329"/>
+</g>
+<path d="M44 280Q71 227 135 239Q178 165 266 209Q367 178 416 228Q457 190 507 205Q551 160 610 191V280" fill="#f3f1ff"/>
+<path d="M88 280Q114 247 165 259C174 222 213 206 244 220Q281 174 347 211C364 182 444 191 452 244Q495 219 540 238Q559 198 610 211V280" fill="#fff" opacity=".88"/>
+<ellipse cx="282" cy="204" rx="36" ry="24" fill="url(#fur)" transform="rotate(15 282 204)"/>
+<ellipse cx="383" cy="198" rx="35" ry="25" fill="url(#fur)" transform="rotate(-20 383 198)"/>
+<path d="M268 220l3 -7m8 10 2 -7m95 5 -2 -7m12 4 -2 -7" stroke="#cb8559" stroke-width="3" stroke-linecap="round"/>
+</svg>
+<div class="front"><h1>Feed Baba</h1><p>Feeding, first foods and prenatal care</p></div>
+</section>
+<section class="card stack">
+<h2>Open in your browser</h2>
+<p>This viewer hasn’t started the app. Feed Baba needs JavaScript and browser storage to track feeds.</p>
+<p>Open this page in Chrome or Safari with JavaScript enabled, then reload.</p>
+</section>
+</main>
 <footer class="row"><span>Saved in this browser only</span><a href="https://getkwords.com/" target="_blank" rel="noreferrer">Explore reading with Kwords ↗</a></footer>
 <dialog><form></form></dialog><div role="status" id="notice"></div>
 <template id="scene">
@@ -277,7 +326,28 @@ function notify(s){
  $('#notice').textContent=s
  messageTimer=setTimeout(()=>$('#notice').textContent='',3000)
 }
-function save(next,msg){
+function showShare(entry){
+ const due=entry.time+data.interval*60000
+ const display=t=>local(new Date(t)).slice(0,10)===today()?clock(t):dateLabel(t)+' '+clock(t)
+ const description=[entry.kind||entry.type,entry.food,entry.amount&&entry.amount+(entry.type==='Nursing'?' min':' ml'),entry.side].filter(Boolean).join(' · ')
+ const lines=['🍼 Feed Baba','','Baby was fed at '+display(entry.time),description]
+ if(data.feeds.find(isMilk)===entry && due>Date.now())lines.push('Next estimated feed: '+display(due))
+ lines.push('','Logged by Dad')
+ const message=lines.join('\n')
+ const panel=document.createElement('section')
+ panel.id='share'
+ panel.className='card'
+ panel.innerHTML=`<div class="row"><strong>Feed saved</strong><a id="whatsapp">WhatsApp</a><a id="sms">Text</a><button aria-label="Dismiss sharing">${icon('close',16)}</button></div>
+ <details><summary>Preview message</summary><p></p></details>`
+ panel.querySelector('p').textContent=message
+ const body=encodeURIComponent(message)
+ panel.querySelector('#whatsapp').href='whatsapp://send?text='+body
+ panel.querySelector('#sms').href=(/iPhone|iPad|iPod/.test(navigator.userAgent)?'sms:&body=':'sms:?body=')+body
+ panel.querySelector('button').onclick=()=>panel.remove()
+ main.prepend(panel)
+ panel.scrollIntoView({block:'nearest'})
+}
+function save(next,msg,shareEntry){
  try{
   if(localStorage.getItem(key)!==revision)throw Error('stale')
   const json=JSON.stringify(next)
@@ -287,7 +357,8 @@ function save(next,msg){
  data=next
  dialog.close()
  render()
- notify(msg)
+ if(shareEntry)showShare(shareEntry)
+ else notify(msg)
 }
 function add(type){return `<button class="primary" data-add="${type}">${icon('plus')}Log ${type==='Meal'?'meal':'feed'}</button>`}
 function title(s,action=''){return `<div class="row"><h1>${s}</h1>${action}</div>`}
@@ -362,6 +433,7 @@ function pregnancy(){
 }
 const pages={Today:dashboard,'Feeding log':historyPage,Milestones:milestones,Pregnancy:pregnancy}
 function render(){
+ document.body.classList.remove("starting")
  $('nav').innerHTML=Object.keys(pages).map(p=>`<button data-page="${p}" ${p===page?'class="active" aria-current="page"':''}>${icon(p)}${p}</button>`).join('')
  main.innerHTML=pages[page]()
  tick()
@@ -403,7 +475,7 @@ function editor(type,e={}){
   }
   const item={type,...rest,time,id:e.id||crypto.getRandomValues(new Uint32Array(3)).join('-')}
   const entries=[...data[list].filter(x=>x.id!==e.id),item].sort(newest)
-  save({...data,[list]:entries},meal?'Meal saved':'Feed saved')
+  save({...data,[list]:entries},meal?'Meal saved':'Feed saved',!meal&&!e.id?item:null)
  },'Save '+noun)
  if(!meal)form.elements.type.onchange=event=>{
   const choice=event.target.value
@@ -445,7 +517,8 @@ try{
   if(event.key===key&&!dialog.open)location.reload()
  })
 }catch(error){
- main.innerHTML='<h2>Unable to load records</h2><p>Check that browser storage is available. Your original records have not been changed.</p>'
+ document.body.classList.add('starting')
+ main.innerHTML='<h2>Unable to load records</h2><p>Open Feed Baba in Chrome and allow browser storage. Your original records have not been changed.</p>'
 }
 </script>
 </html>
